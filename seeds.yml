@@ -1,0 +1,17 @@
+version: 2
+seeds:
+  - name: employees
+    config:
+      schema: RAW
+      column_types:
+        emp_id: varchar
+        dept: varchar
+        title: varchar
+        level: varchar
+        location: varchar
+        hire_date: date
+        base_salary: number(12,2)
+        bonus_target_pct: number(5,2)
+        equity_annual_value: number(12,2)
+        performance_rating: integer
+        gender: varchar
